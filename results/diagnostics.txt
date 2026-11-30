@@ -1,0 +1,6 @@
+GCC 16.1.0, C++23
+03_dangling_original.cpp
+error: no match for 'operator*' (operand type is 'std::ranges::dangling')
+
+04_average_original.cpp
+error: passing 'const std::ranges::transform_view<std::ranges::filter_view<std::ranges::iota_view<int, int>, main()::<lambda(int)> >, main()::<lambda(int)> >' as 'this' argument discards qualifiers [-fpermissive]
